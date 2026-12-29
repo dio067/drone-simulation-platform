@@ -1,0 +1,20 @@
+# ROS 2 generated directories
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editors
+.idea/
+.vscode/
+
+# Recorded experiments
+*.db3
+*.mcap
+
+# Local environment
+.env
