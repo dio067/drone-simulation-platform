@@ -1,0 +1,20 @@
+<launch>
+
+    <node
+        pkg="simulation_monitoring"
+        exec="system_monitor"
+        name="system_monitor"
+        output="screen"
+    />
+
+    <node
+        pkg="simulation_monitoring"
+        exec="heartbeat_listener"
+        name="heartbeat_listener"
+        output="screen">
+
+        <param name="timeout_sec" value="3.0"/>
+
+    </node>
+
+</launch>
