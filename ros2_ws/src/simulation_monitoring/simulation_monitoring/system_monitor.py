@@ -1,5 +1,6 @@
 import rclpy
 from rclpy.node import Node
+from std_msgs.msg import UInt64
 
 
 class SystemMonitor(Node):
@@ -8,6 +9,8 @@ class SystemMonitor(Node):
 
         self.counter = 0
 
+        self.heartbeat_pub = self.create_publisher(UInt64, "/monitor/heartbeat", 10)
+
         self.timer = self.create_timer(1.0, self.timer_callback)
 
         self.get_logger().info("System monitor started")
@@ -15,7 +18,11 @@ class SystemMonitor(Node):
     def timer_callback(self):
         self.counter += 1
 
-        self.get_logger().info(f"System monitor running: {self.counter}")
+        msg = UInt64()
+        msg.data = self.counter
+
+        self.heartbeat_pub.publish(msg)
+        self.get_logger().info(f"Published heartbeat: {msg.data}")
 
 
 def main(args=None):
