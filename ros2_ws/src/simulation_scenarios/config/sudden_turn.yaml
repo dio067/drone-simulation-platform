@@ -1,0 +1,6 @@
+scenario_runner:
+  ros__parameters:
+    pattern: "sudden_turn"
+    speed: 2.0
+    turn_time: 10.0
+    duration: 30.0

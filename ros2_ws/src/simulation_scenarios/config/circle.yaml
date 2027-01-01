@@ -1,0 +1,6 @@
+scenario_runner:
+  ros__parameters:
+    pattern: "circle"
+    speed: 1.0
+    radius: 5.0
+    duration: 30.0

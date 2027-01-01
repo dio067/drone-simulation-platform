@@ -1,0 +1,5 @@
+scenario_runner:
+  ros__parameters:
+    pattern: "straight"
+    speed: 1.0
+    duration: 30.0
