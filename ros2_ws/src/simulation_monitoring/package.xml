@@ -11,6 +11,8 @@
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>launch_xml</exec_depend>
 
+  <depend>simulation_interfaces</depend>
+  <depend>simulation_utils</depend>
   <depend>px4_msgs</depend>
   <depend>rclpy</depend>
   <depend>geometry_msgs</depend>

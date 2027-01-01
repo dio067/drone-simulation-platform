@@ -1,0 +1,37 @@
+<launch>
+
+    <node
+        pkg="simulation_monitoring"
+        exec="ownship_state"
+        namespace="vehicle_1"
+        name="ownship_state"
+        output="screen">
+
+        <param
+            name="vehicle_id"
+            value="vehicle_1"/>
+
+        <param
+            name="input_topic"
+            value="/fmu/out/vehicle_local_position_v1"/>
+
+    </node>
+
+    <node
+        pkg="simulation_monitoring"
+        exec="ownship_state"
+        namespace="vehicle_2"
+        name="ownship_state"
+        output="screen">
+
+        <param
+            name="vehicle_id"
+            value="vehicle_2"/>
+
+        <param
+            name="input_topic"
+            value="/px4_1/fmu/out/vehicle_local_position_v1"/>
+
+    </node>
+
+</launch>
