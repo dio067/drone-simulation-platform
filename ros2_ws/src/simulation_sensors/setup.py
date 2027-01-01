@@ -22,6 +22,6 @@ setup(
         ],
     },
     entry_points={
-        "console_scripts": ["image_viewer = simulation_sensor.image_viewer:main"],
+        "console_scripts": ["image_viewer = simulation_sensors.image_viewer:main"],
     },
 )
