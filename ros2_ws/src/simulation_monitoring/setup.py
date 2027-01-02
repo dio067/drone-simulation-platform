@@ -30,6 +30,7 @@ setup(
             "heartbeat_listener = simulation_monitoring.heartbeat_listener:main",
             "telemetry_monitor = simulation_monitoring.telemetry_monitor:main",
             "ownship_state = simulation_monitoring.ownship_state:main",
+            "truth_logger = simulation_monitoring.truth_logger:main",
         ],
     },
 )
